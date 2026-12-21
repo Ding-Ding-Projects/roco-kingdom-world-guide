@@ -53,3 +53,9 @@ python scripts/build_reference_snapshot.py --source-root $env:TEMP\rocom-wiki-da
 ```
 
 After a refresh, review source dates, licensing, record joins, counts, missing values, and the published data files. Keep the exact upstream revision beside the generated data.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
